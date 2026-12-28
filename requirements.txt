@@ -1,0 +1,3 @@
+python-docx  # reads Word files: text, headings, lists, tables and pictures
+pymupdf      # reads PDF files and extracts their pictures
+watchdog     # tells folder_watcher.py when a file is added or changed

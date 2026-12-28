@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" MadCap:lastBlockDepth="2" MadCap:lastHeight="635" MadCap:lastWidth="1173">
+ <head>
+  <title>sample</title>
+ </head>
+ <body>
+  <h1>sample</h1>
+  <p>This file has one section for each feature of DocToFlare. After you convert it, check each section against its line that starts with <b>Expected</b>.</p>  <h1><a name="Text_and_links"></a>Text and links</h1>  <p>Files are uploaded from the <b>Import</b> page. For help, see <a href="https://www.example.com/help">the help page</a>.</p>  <p>First line of an address<br />Second line of the same address</p>  <p>Expected: “Import” is bold, the link works, and the address is on two lines.</p>  <h2><a name="Heading_levels"></a>Heading levels</h2>  <h3><a name="A_third-level_heading"></a>A third-level heading</h3>  <h4><a name="A_fourth-level_heading"></a>A fourth-level heading</h4>  <p>Expected: each heading above is smaller than the one before it.</p>  <h1><a name="Bullets"></a>Bullets</h1>  <ul style="list-style-type: disc;"><li>Save the file as CSV or XLSX.</li><li>Keep the header row. It must include:<ul style="list-style-type: circle;"><li>Order ID</li><li>Order date</li></ul></li><li>Use one file for each day.</li></ul>  <p>Expected: three bullets, with two smaller bullets inside the second one.</p>  <h2><a name="Bullets_from_the_List_Bullet_style"></a>Bullets from the List Bullet style</h2>  <ul style="list-style-type: disc;"><li>Green means that every row was accepted.</li><li>Orange means that some rows need attention.</li></ul>  <p>Expected: two bullets, not two plain paragraphs.</p>  <h1><a name="Steps_with_a_picture"></a>Steps with a picture</h1>  <ol style="list-style-type: decimal;"><li>Open the <b>Import</b> page.</li><li>Select <b>Add file</b>.<p class="mc-image-placeholder" style="color: #b00020; font-style: italic;">[IMAGE PLACEHOLDER: insert images/sample/Steps_with_a_picture_01.png here]</p></li><li>Choose the file, and then select <b>Upload</b>.</li></ol>  <p>The upload can take a few minutes.</p>  <ol start="4" style="list-style-type: decimal;"><li>Wait until the result appears.</li><li>Select the result to see its rows.</li></ol>  <p>Expected: steps 1 to 5 in order. A red picture marker is inside step 2, and step 4 still shows as 4.</p>  <h2><a name="Steps_with_sub-steps"></a>Steps with sub-steps</h2>  <ol style="list-style-type: decimal;"><li>Correct the file:<ol style="list-style-type: lower-alpha;"><li>Open the rejected rows.</li><li>Correct each error.</li></ol></li><li>Upload the file again.</li></ol>  <p>Expected: numbering starts again at 1, with steps a and b inside step 1.</p>  <h1><a name="Picture_after_a_list"></a>Picture after a list</h1>  <ul style="list-style-type: disc;"><li>Loaded files stay for 30 days.</li><li>Rejected files stay for 7 days.</li></ul>  <p class="mc-image-placeholder" style="color: #b00020; font-style: italic;">[IMAGE PLACEHOLDER: insert images/sample/Picture_after_a_list_01.png here]</p>  <p>Older results are found by searching for the file name.</p>  <p>Expected: the red picture marker is after the bullets, not before them.</p>  <h1><a name="Tables"></a>Tables</h1>  <h2><a name="Simple_table"></a>Simple table</h2><table style="width: 100%;mc-table-style: url('Resources/TableStyles/TableTopNavigation.css');" class="TableStyle-TableTopNavigation" cellspacing="0">
+  <col class="TableStyle-TableTopNavigation-Column-Column1" />
+  <col class="TableStyle-TableTopNavigation-Column-Column2" />
+  <thead>
+    <tr class="TableStyle-TableTopNavigation-Head-Header1">
+      <th class="TableStyle-TableTopNavigation-HeadE-Column1-Header1" style="vertical-align: top;padding-left: 10px;padding-right: 10px;padding-top: 5px;padding-bottom: 5px;border-bottom-style: solid;border-bottom-width: 1px;border-bottom-color: #ffffff;"><p><b>Result</b></p></th>
+      <th class="TableStyle-TableTopNavigation-HeadD-Column2-Header1" style="vertical-align: top;padding-left: 10px;padding-right: 10px;padding-top: 5px;padding-bottom: 5px;border-bottom-style: solid;border-bottom-width: 1px;border-bottom-color: #ffffff;"><p><b>Meaning</b></p></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="TableStyle-TableTopNavigation-Body-Body1">
+      <td class="TableStyle-TableTopNavigation-BodyE-Column1-Body1" style="vertical-align: top;text-align: left;padding-left: 10px;padding-right: 10px;padding-top: 5px;padding-bottom: 5px;"><p>Loaded</p></td>
+      <td class="TableStyle-TableTopNavigation-BodyD-Column2-Body1" style="vertical-align: top;text-align: left;padding-left: 10px;padding-right: 10px;padding-top: 5px;padding-bottom: 5px;"><p>Every row was accepted.</p></td>
+    </tr>
+    <tr class="TableStyle-TableTopNavigation-Body-Body2">
+      <td class="TableStyle-TableTopNavigation-BodyE-Column1-Body2" style="vertical-align: top;text-align: left;padding-left: 10px;padding-right: 10px;padding-top: 5px;padding-bottom: 5px;"><p>Partial</p></td>
+      <td class="TableStyle-TableTopNavigation-BodyD-Column2-Body2" style="vertical-align: top;text-align: left;padding-left: 10px;padding-right: 10px;padding-top: 5px;padding-bottom: 5px;"><p>Some rows need attention.</p></td>
+    </tr>
+    <tr class="TableStyle-TableTopNavigation-Body-Body1">
+      <td class="TableStyle-TableTopNavigation-BodyB-Column1-Body1" style="vertical-align: top;text-align: left;padding-left: 10px;padding-right: 10px;padding-top: 5px;padding-bottom: 5px;"><p>Rejected</p></td>
+      <td class="TableStyle-TableTopNavigation-BodyA-Column2-Body1" style="vertical-align: top;text-align: left;padding-left: 10px;padding-right: 10px;padding-top: 5px;padding-bottom: 5px;"><p>Values &lt; 3 and &gt; 9 are not allowed.</p></td>
+    </tr>
+  </tbody>
+</table>  <p>Expected: a header row and three body rows. The &lt; and &gt; signs are visible.</p>  <h2><a name="Merged_cells"></a>Merged cells</h2><table style="width: 100%;mc-table-style: url('Resources/TableStyles/TableTopNavigation.css');" class="TableStyle-TableTopNavigation" cellspacing="0">
+  <col class="TableStyle-TableTopNavigation-Column-Column1" />
+  <col class="TableStyle-TableTopNavigation-Column-Column2" />
+  <col class="TableStyle-TableTopNavigation-Column-Column3" />
+  <thead>
+    <tr class="TableStyle-TableTopNavigation-Head-Header1">
+      <th class="TableStyle-TableTopNavigation-HeadE-Column1-Header1" style="vertical-align: top;padding-left: 10px;padding-right: 10px;padding-top: 5px;padding-bottom: 5px;border-bottom-style: solid;border-bottom-width: 1px;border-bottom-color: #ffffff;"><p><b>File type</b></p></th>
+      <th class="TableStyle-TableTopNavigation-HeadD-Column2-Header1" colspan="2" style="vertical-align: top;padding-left: 10px;padding-right: 10px;padding-top: 5px;padding-bottom: 5px;border-bottom-style: solid;border-bottom-width: 1px;border-bottom-color: #ffffff;"><p><b>Limits</b></p></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="TableStyle-TableTopNavigation-Body-Body1">
+      <td class="TableStyle-TableTopNavigation-BodyE-Column1-Body1" rowspan="2" style="vertical-align: top;text-align: left;padding-left: 10px;padding-right: 10px;padding-top: 5px;padding-bottom: 5px;"><p>CSV</p></td>
+      <td class="TableStyle-TableTopNavigation-BodyE-Column2-Body1" style="vertical-align: top;text-align: left;padding-left: 10px;padding-right: 10px;padding-top: 5px;padding-bottom: 5px;"><p>Size</p></td>
+      <td class="TableStyle-TableTopNavigation-BodyD-Column3-Body1" style="vertical-align: top;text-align: left;padding-left: 10px;padding-right: 10px;padding-top: 5px;padding-bottom: 5px;"><p>50 MB</p></td>
+    </tr>
+    <tr class="TableStyle-TableTopNavigation-Body-Body2">
+      <td class="TableStyle-TableTopNavigation-BodyE-Column2-Body2" style="vertical-align: top;text-align: left;padding-left: 10px;padding-right: 10px;padding-top: 5px;padding-bottom: 5px;"><p>Rows</p></td>
+      <td class="TableStyle-TableTopNavigation-BodyD-Column3-Body2" style="vertical-align: top;text-align: left;padding-left: 10px;padding-right: 10px;padding-top: 5px;padding-bottom: 5px;"><p>100,000</p></td>
+    </tr>
+    <tr class="TableStyle-TableTopNavigation-Body-Body1">
+      <td class="TableStyle-TableTopNavigation-BodyB-Column1-Body1" style="vertical-align: top;text-align: left;padding-left: 10px;padding-right: 10px;padding-top: 5px;padding-bottom: 5px;"><p>XLSX</p></td>
+      <td class="TableStyle-TableTopNavigation-BodyB-Column2-Body1" style="vertical-align: top;text-align: left;padding-left: 10px;padding-right: 10px;padding-top: 5px;padding-bottom: 5px;"><p>Size</p></td>
+      <td class="TableStyle-TableTopNavigation-BodyA-Column3-Body1" style="vertical-align: top;text-align: left;padding-left: 10px;padding-right: 10px;padding-top: 5px;padding-bottom: 5px;"><p>20 MB</p></td>
+    </tr>
+  </tbody>
+</table>  <p>Expected: “Limits” covers two columns and “CSV” covers two rows. Neither word is repeated.</p>  <h2><a name="Table_with_one_row"></a>Table with one row</h2><table style="width: 100%;mc-table-style: url('Resources/TableStyles/TableTopNavigation.css');" class="TableStyle-TableTopNavigation" cellspacing="0">
+  <col class="TableStyle-TableTopNavigation-Column-Column1" />
+  <col class="TableStyle-TableTopNavigation-Column-Column2" />
+  <tbody>
+    <tr class="TableStyle-TableTopNavigation-Body-Body1">
+      <td class="TableStyle-TableTopNavigation-BodyB-Column1-Body1" style="vertical-align: top;text-align: left;padding-left: 10px;padding-right: 10px;padding-top: 5px;padding-bottom: 5px;"><p>Support hours</p></td>
+      <td class="TableStyle-TableTopNavigation-BodyA-Column2-Body1" style="vertical-align: top;text-align: left;padding-left: 10px;padding-right: 10px;padding-top: 5px;padding-bottom: 5px;"><p>Monday to Friday, 9:00 to 17:00</p></td>
+    </tr>
+  </tbody>
+</table>  <p>Expected: one row with two cells.</p>  <h1><a name="Code_samples"></a>Code samples</h1>  <p>JSON response:</p>  <pre><code class="language-json">{
+  "file": "orders.csv",
+  "status": "Loaded",
+  "rows": 120
+}</code></pre>  <p>XML response:</p>  <pre><code class="language-xml">&lt;result&gt;
+  &lt;file&gt;orders.csv&lt;/file&gt;
+  &lt;status&gt;Loaded&lt;/status&gt;
+&lt;/result&gt;</code></pre>  <p>Expected: both samples are plain code with their spaces kept, not table cells.</p>  <h1><a name="Notes"></a>Notes</h1>  <p class="Note"><b>Note:</b> The largest file size is 50 MB.</p>  <p>Expected: “Note:” is bold, and the paragraph has the note class.</p>  <h1><a name="Tracked_changes_and_form_fields"></a>Tracked changes and form fields</h1>  <p>Orders are kept for 30 days.</p>  <p>Document status: Approved</p>  <p>Expected: “Orders are kept for 30 days.” and “Document status: Approved”. The number 14 does not appear.</p>
+ </body>
+</html>
